@@ -1,0 +1,26 @@
+h1 {
+  color: rgb(58, 216, 58);
+  background-color: white;
+  place-self: center;
+}
+
+* {
+  background-color: black;
+}
+
+h3 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  color: white;
+  text-align: center;
+  color: rgb(58, 216, 58);
+}
+
+.grid_1-1-1 {
+  display: flex;
+  gap: 5rem;
+  margin-left: 5rem;
+}
